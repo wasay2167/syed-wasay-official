@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#100f22" />
+  <meta name="description" content="A little garden made with love, just for you." />
+  <title>A Garden For You ✿</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main id="experience">
+    <div id="scene" aria-label="A magical three-dimensional flower garden"></div>
+    <div class="vignette"></div>
+    <div class="grain"></div>
+
+    <header class="hud">
+      <div class="brand"><span class="brand-mark">✿</span> A GARDEN FOR YOU</div>
+      <div class="hud-right"><span class="sound-label" id="soundLabel">A LITTLE MOMENT OF MAGIC</span><span class="sparkle">✧</span></div>
+    </header>
+
+    <section class="intro screen active" id="intro">
+      <div class="eyebrow"><span></span> SOMETHING I MADE FOR YOU <span></span></div>
+      <h1>Some things are<br><em>too beautiful</em> for words.</h1>
+      <p class="intro-copy">So I made you a little world instead.<br>A place where the flowers bloom just for you.</p>
+      <button class="primary-btn" id="enterButton">STEP INTO YOUR GARDEN <span>↗</span></button>
+      <div class="microcopy">put on your favourite song · turn your brightness up</div>
+    </section>
+
+    <section class="dedication screen" id="dedication">
+      <div class="eyebrow"><span></span> THIS LITTLE WORLD IS YOURS <span></span></div>
+      <div class="name-line">For <em id="herName">YOUR NAME</em><span class="heart">♥</span></div>
+      <p class="letter">If I could, I would give you every flower in the world.<br>
+        Until then, I made you a little place where they never fade.</p>
+      <p class="forever">You make my world more beautiful. Every single day.</p>
+      <div class="signature">With all my love, always.</div>
+      <button class="replay-btn" id="replayButton">EXPERIENCE IT AGAIN <span>↻</span></button>
+    </section>
+
+    <div class="bottom-caption" id="caption">a thousand flowers, and still none as lovely as you <span>♥</span></div>
+    <div class="loading" id="loading"><span></span><span></span><span></span></div>
+    <div class="progress-track"><div id="progress"></div></div>
+    <noscript>This experience needs JavaScript enabled to show the 3D garden.</noscript>
+  </main>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
