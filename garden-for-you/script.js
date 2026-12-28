@@ -1,7 +1,7 @@
 import * as THREE from "three";
 
 // PERSONALISE THIS LINE: replace YOUR NAME with her name.
-const HER_NAME = "Mere Mew Billi";
+const HER_NAME = "-----------";
 
 const mount = document.querySelector("#scene");
 const experience = document.querySelector("#experience");
